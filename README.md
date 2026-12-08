@@ -37,13 +37,13 @@
 1. Open **Obtainium** and tap **Add App**.
 2. Enter this repository URL:
    ```text
-   https://github.com/n4cra/sift-recipes
+   https://github.com/rowsdower-io/sift-recipes
    ```
 3. Tap **Add** — Obtainium automatically detects the APK attached to GitHub Releases and notifies you of future updates.
 
 ### Manual APK Install
 
-Download the latest `sift-v*.apk` from the [Releases](https://github.com/n4cra/sift-recipes/releases) page and install it on Android 8.0+ (API 26+).
+Download the latest `sift-v*.apk` from the [Releases](https://github.com/rowsdower-io/sift-recipes/releases) page and install it on Android 8.0+ (API 26+).
 
 ---
 
