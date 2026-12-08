@@ -1,0 +1,14 @@
+services:
+  sift-sync:
+    build: .
+    container_name: sift-sync
+    restart: unless-stopped
+    ports:
+      - "8765:8765"
+    environment:
+      - SIFT_DB_PATH=/data/sift_sync.db
+    volumes:
+      - sift_data:/data
+
+volumes:
+  sift_data:

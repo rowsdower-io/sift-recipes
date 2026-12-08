@@ -1,0 +1,32 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+**/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Keystores & secrets
+*.jks
+*.keystore
+
+# Python / LAN sync server runtime artifacts
+server/__pycache__/
+server/.pytest_cache/
+server/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Local scratch assets
+Gemini_Generated_Image_*.jpeg
